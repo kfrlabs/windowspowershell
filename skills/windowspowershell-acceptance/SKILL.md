@@ -1,6 +1,6 @@
 ---
 name: windowspowershell-acceptance
-description: Campagne complete d'acceptance testing du module Puppet windowspowershell sur un vrai serveur Windows (labo 172.18.122.203). A utiliser chaque fois que l'utilisateur mentionne acceptance testing, validation labo, campagne de tests Windows, double puppet apply, idempotence, runtime PowerShell 5.1/7, backend repository/gallery/proxy, profils PowerShell, facts powershell7/long_paths_enabled, regression ou PR test/acceptance-lab-validation, meme sans nommer explicitement ce skill.
+description: Campagne complete d'acceptance testing du module Puppet windowspowershell sur un vrai serveur Windows (labo 172.18.122.202). A utiliser chaque fois que l'utilisateur mentionne acceptance testing, validation labo, campagne de tests Windows, double puppet apply, idempotence, runtime PowerShell 5.1/7, backend repository/gallery/proxy, profils PowerShell, facts powershell7/long_paths_enabled, regression ou PR test/acceptance-lab-validation, meme sans nommer explicitement ce skill.
 ---
 
 # Windowspowershell Acceptance Testing
@@ -21,7 +21,7 @@ completer ensuite.
    code de retour et fichier temoin. Un test non execute = `NOT TESTED`,
    jamais `PASS`.
 2. **Plan avant labo.** Phase 1 (audit) produit toujours un plan de
-   campagne ecrit. Aucune operation sur `172.18.122.203` avant
+   campagne ecrit. Aucune operation sur `172.18.122.202` avant
    inventaire (Phase 2) et staging securise (Phase 3).
 3. **Securite labo d'abord.** Voir `references/safety-guardrails.md`.
    En cas de doute : stop, sauvegarde, autorisation explicite.
@@ -61,7 +61,7 @@ precise des lacunes. Ne pas recreer un test fonctionnel.
 
 ### Phase 2 — Inventaire du serveur Windows
 
-Cible : SSH `adminlocalecritel@172.18.122.203`, agent OpenVox installe,
+Cible : SSH `adminlocalecritel@172.18.122.202`, agent OpenVox installe,
 deja integre a l'environnement Puppet du control-repo
 `git@gitlab.ecritel.net:clients/software-and-images-and-management-limited/puppet.git`.
 
@@ -192,6 +192,6 @@ soi-meme.
 ## Compatibilite
 
 - Labo : Windows Server (2022/2025 verifies en CI), Puppet/OpenVox 8,
-  PowerShell 5.1 (+ 7 si installe), SSH `adminlocalecritel@172.18.122.203`.
+  PowerShell 5.1 (+ 7 si installe), SSH `adminlocalecritel@172.18.122.202`.
 - Ne requiert aucun credential dans le skill ; les tests Gallery/proxy
   restants en ligne restent separes des jobs publics.
