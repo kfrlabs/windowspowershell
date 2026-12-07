@@ -18,7 +18,6 @@ spec/fixtures/
 .rendered-powershell/
 .opencode/
 tools/
-skills/
 TESTING.md
 CONTRIBUTING.md
 CODE_OF_CONDUCT.md

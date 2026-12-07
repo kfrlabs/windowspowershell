@@ -4,7 +4,7 @@ description: Campagne complete d'acceptance testing du module windowspowershell 
 
 Exécute la campagne d'acceptance testing via le skill @windowspowershell-acceptance.
 
-Suis strictement le workflow en 9 phases de `skills/windowspowershell-acceptance/SKILL.md` et lis les références associées (`lab-inventory.md`, `safety-guardrails.md`, `execution-runbook.md`, `coverage-matrix.md`, `regression-pr.md`) au moment indiqué par le skill.
+Suis strictement le workflow en 9 phases de `.opencode/skills/windowspowershell-acceptance/SKILL.md` et lis les références associées (`lab-inventory.md`, `safety-guardrails.md`, `execution-runbook.md`, `coverage-matrix.md`, `regression-pr.md`) au moment indiqué par le skill.
 
 Objectif / périmètre demandé :
 $ARGUMENTS
