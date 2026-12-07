@@ -17,6 +17,7 @@ coverage/
 spec/fixtures/
 .rendered-powershell/
 tools/
+skills/
 TESTING.md
 CONTRIBUTING.md
 CODE_OF_CONDUCT.md
